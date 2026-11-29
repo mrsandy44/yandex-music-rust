@@ -2,6 +2,8 @@
 
 > **Отличие этого форка от [v8816/yandex-music-rust](https://github.com/v8816/yandex-music-rust):** исправлено переключение звукового вывода Windows. Если во время воспроизведения сменить устройство по умолчанию (например, подключить Bluetooth-наушники), плеер заново открывает аудиопоток и продолжает трек с той же позиции — без выхода из приложения. Изменение отправлено в [PR #16](https://github.com/v8816/yandex-music-rust/pull/16).
 
+**[Скачать пропатченную сборку (EXE)](https://github.com/mrsandy44/yandex-music-rust/releases/latest)** · [SHA256SUMS.txt](https://github.com/mrsandy44/yandex-music-rust/releases/latest/download/SHA256SUMS.txt)
+
 Лёгкий неофициальный клиент Яндекс Музыки для Windows на Rust. Один EXE с «Моей волной», мини-плеером, треем и Discord Rich Presence.
 
 **[Скачать для Windows x64](https://github.com/v8816/yandex-music-rust/releases/latest)** · [Сообщить об ошибке](https://github.com/v8816/yandex-music-rust/issues/new)
